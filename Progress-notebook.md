@@ -1,0 +1,1 @@
+editing of book 24 left off on main scholia editing of folio 317r, scholion 24.48
