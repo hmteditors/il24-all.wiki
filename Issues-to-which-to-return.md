@@ -1,2 +1,3 @@
--@ word notes in interlinear glosses
+- @ word notes in interlinear glosses
 - Washington Seminar Team C intermarginal numbering system duplicates w/ others
+- Line indexing
